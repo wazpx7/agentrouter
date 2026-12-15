@@ -1,0 +1,16 @@
+[
+  {
+    "name": "__Secure-1PSID",
+    "value": "g.a000FwlxywPqmqwr8y6O6JN1zcQgVSANeVpEqz7r3--W7AOhI6Mo9mmmAgbMchHoLnSOVfaY4wACgYKAasSARYSFQHGX2MitY0hCJV-sBiw0MFPlUj8ZxoVAUF8yKp28FhEF3boEbRu4WS34VoA0076",
+    "domain": ".google.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true,
+    "sameSite": "unspecified",
+    "firstPartyDomain": "",
+    "partitionKey": null,
+    "expirationDate": 1831816214.828,
+    "storeId": "firefox-default",
+    "url": "https://www.google.com/"
+  }
+]
